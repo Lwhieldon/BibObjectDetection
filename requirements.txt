@@ -1,0 +1,38 @@
+# Requisitos del Proyecto - Detección de Números de Dorsal
+# Instalar con: pip install -r requirements.txt
+
+# Deep Learning y GPU
+# Nota: Para PyTorch con CUDA, usa en su lugar:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+torch>=1.12.0
+torchvision>=0.13.0
+torchaudio>=0.12.0
+
+# Computer Vision
+opencv-python>=4.6.0
+opencv-contrib-python>=4.6.0
+
+# Procesamiento de datos
+numpy>=1.21.0
+pandas>=1.3.0
+scipy>=1.7.0
+h5py>=3.6.0
+
+# Visualización
+matplotlib>=3.4.0
+
+# Aumento de datos
+imgaug>=0.4.0
+
+# Jupyter
+jupyter>=1.0.0
+notebook>=6.4.0
+ipython>=7.30.0
+ipykernel>=6.6.0
+
+# Utilidades
+tqdm>=4.62.0
+Pillow>=9.0.0
+
+# Excel
+openpyxl>=3.0.0
